@@ -10,8 +10,8 @@ Here's a list of message that are sent when various events happen surrounding ro
 Info:
 * Student Name
 
-Called from `command/SubmitRoomChangeRequestCommand.php`
-Implemented in `HMS_Email::sendRoomChangeRequestReceivedConfirmation()`
+Called from `command/SubmitRoomChangeRequestCommand.php`  
+Implemented in `HMS_Email::sendRoomChangeRequestReceivedConfirmation()`  
 Template: `email/roomChangeRequestReceivedConfirmation.tpl`
 
 #### Swap Request Needs Approval
