@@ -8,7 +8,7 @@ Here's a list of message that are sent when various events happen surrounding ro
 “_Dear {name}, We have received your request.._”
 
 Info:
-* Student Name
+* Student Name `{STUDENT_NAME}`
 
 Called from `command/SubmitRoomChangeRequestCommand.php`  
 Implemented in `HMS_Email::sendRoomChangeRequestReceivedConfirmation()`  
@@ -22,11 +22,15 @@ Template: `email/roomChangeRequestReceivedConfirmation.tpl`
 “_Jeremy has submitted a room change request and would like you to switch rooms. Here's the plan:_”
 
 Info:
-* Requestor’s Name
-* For each participant
- * Participant Name
- * Participant’s Current Room #
- * Participant’s Destination Room #
+* Requestor’s Name `{REQUESTOR_NAME}`
+* For each participant `{PARTICIPANTS}`
+ * Participant Name `{NAME}`
+ * Participant’s Current Room # `{CURRENT}`
+ * Participant’s Destination Room # `{DESTINATION}`
+
+Called from `command/SubmitRoomChangeRequestCommand.php`  
+Implemented in `HMS_Email::sendRoomChangeParticipantNotice()`  
+Template: `email/roomChangeParticipantNotice.tpl`
 
 #### Request Needs Approval
 (if request has exactly one participant, i.e. the requestor. It is not a swap request.)
@@ -38,9 +42,10 @@ Info:
 Note: This is a distinct message because the single participant lacks a destination bed.
 
 Info:
-* Student Name
-* Banner ID
-* Current room #
+* Student Name `{STUDENT_NAME}`
+* Banner ID `{BANNER_ID}`
+* Current room # `{CURRENT_ASSIGNMENT}`
+* Cell Phone # `{CELL_PHONE}`
 
 Called from `command/SubmitRoomChangeRequestCommand.php`  
 Implemented in `HMS_Email::sendRoomChangeCurrRDNotice()`  
