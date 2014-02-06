@@ -64,7 +64,6 @@ Info:
  * Participant’s Banner ID `BANNER_ID`
  * Participant’s current location `CURRENT_ASSIGNMENT`
  * Participant’s destination room (if any) `FUTURE_ASSIGNMENT`
- * Participant's cell phone `CELL_PHONE`
 
 Called from `command/RoomChangeStudentApproveCommand.php`  
 Implemented in `HMS_Email::sendRoomChangeParticipantNotice()`  
@@ -79,11 +78,15 @@ Template: `email/roomChangeParticipantNotice.tpl`
 “_A room swap request needs your approval…_”
 
 Info:
-* For each participant
- * Participant’s Name
- * Participant’s Banner ID
- * Participant’s current location
- * Participant’s destination room
+* For each participant `PARTICIPANT`
+ * Participant’s Name `NAME`
+ * Participant’s Banner ID `BANNER_ID`
+ * Participant’s current location `CURRENT`
+ * Participant’s destination room `DESTINATION`
+
+Called from `command/SubmitRoomChangeRequestCommand.php`  
+Implemented in `HMS_Email::sendRoomChangeCurrRDNotice()`  
+Template: `email/roomChangeRequestCurrRDNotice.tpl`
 
 #### Potential Room Change
 **To** Future Roommates -- That is: Anyone assigned in destination room(s) who is not listed as a participant; could be multiple rooms for a swap request
@@ -98,11 +101,15 @@ Info:
 “_A room change request has been submitted by… moving from->to…_”
 
 Info:
-* For each participant
- * Participant’s Name
- * Participant’s Banner ID
- * Participant’s current location
- * Participant’s destination room
+* For each participant `PARTICIPANT`
+ * Participant’s Name `NAME`
+ * Participant’s Banner ID `BANNER_ID`
+ * Participant’s current location `CURRENT`
+ * Participant’s destination room `DESTINATION`
+
+Called from `command/RoomChangeCurrRdApproveCommand.php`  
+Implemented in `HMS_Email::sendRoomChangeFutureRDNotice()`  
+Template: `email/roomChangeRequestFutureRDNotice.tpl`
 
 ## Housing Approves Request
 
