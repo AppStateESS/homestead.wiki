@@ -59,11 +59,16 @@ Template: `email/roomChangeRequestCurrRDNotice.tpl`
 “_A room swap request needs your approval.._”
 
 Info:
-* For each participant
- * Participant’s Name
- * Participant’s Banner ID
- * Participant’s current location
- * Participant’s destination room
+* For each participant `PARTICIPANT`
+ * Participant’s Name `STUDENT_NAME`
+ * Participant’s Banner ID `BANNER_ID`
+ * Participant’s current location `CURRENT_ASSIGNMENT`
+ * Participant’s destination room (if any) `FUTURE_ASSIGNMENT`
+ * Participant's cell phone `CELL_PHONE`
+
+Called from `command/RoomChangeStudentApproveCommand.php`  
+Implemented in `HMS_Email::sendRoomChangeParticipantNotice()`  
+Template: `email/roomChangeParticipantNotice.tpl`
 
 ## Current RD Approves Request
 (For both Switch and swap)
