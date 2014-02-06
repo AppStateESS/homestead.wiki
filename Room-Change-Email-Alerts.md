@@ -42,6 +42,10 @@ Info:
 * Banner ID
 * Current room #
 
+Called from `command/SubmitRoomChangeRequestCommand.php`  
+Implemented in `HMS_Email::sendRoomChangeCurrRDNotice()`  
+Template: `email/roomChangeRequestCurrRDNotice.tpl`
+
 ## All Participants Approve Swap
 (if # participants > 1; i.e. is a swap request)
 #### Request Needs Approval
