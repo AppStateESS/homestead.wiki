@@ -84,9 +84,9 @@ Info:
  * Participant’s current location `CURRENT`
  * Participant’s destination room `DESTINATION`
 
-Called from `command/SubmitRoomChangeRequestCommand.php`  
-Implemented in `HMS_Email::sendRoomChangeCurrRDNotice()`  
-Template: `email/roomChangeRequestCurrRDNotice.tpl`
+Called from `command/RoomChangeCurrRdApproveCommand.php`  
+Implemented in `HMS_Email::sendRoomChangeFutureRDNotice()`  
+Template: `email/roomChangeRequestFutureRDNotice.tpl`
 
 #### Potential Room Change
 **To** Future Roommates -- That is: Anyone assigned in destination room(s) who is not listed as a participant; could be multiple rooms for a swap request
