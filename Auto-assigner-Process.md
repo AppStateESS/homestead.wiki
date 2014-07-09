@@ -1,5 +1,7 @@
 # How the Auto-assigner Works
 
+The Auto-assigner works in two phases. The first phase makes a list of roommate pairs, and the second phase assigns those pairs.
+
 ## Phase 1 - Roommate Pairs
 1. Create a list of all un-assigned freshmen.
 2. Make roommate pairs for all students
