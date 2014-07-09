@@ -2,6 +2,13 @@
 
 The Auto-assigner works in two phases. The first phase makes a list of roommate pairs, and the second phase assigns those pairs.
 
+## Goals and Priorities
+The goals of the auto-assigner are, in this order:
+* Assign students in order according to their application date. This avoids having students who apply early end up in overflow.
+* Honor requests for single-gender housing. (Everyone's child is pure as the driven snow...)
+* Honor confirmed roommate requests
+* Fill all empty, available rooms
+
 ## Phase 1 - Roommate Pairs
 1. Create a list of all un-assigned freshmen.
 2. Make roommate pairs for all students
