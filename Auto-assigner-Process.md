@@ -27,6 +27,8 @@ The goals of the auto-assigner are, in this order:
 * The Auto-assigner does not handle suites (i.e. 3+ person rooms)
 * The Auto-assigner does not break confirmed roommate requests (assigning one student from a confirmed request without assigning the other)
 * The Auto-assigner does not assign individual students (it works in pairs of two, with two-person rooms)
+* It's best to consolidate/combine any two students who don't have roommates into a single room. This frees up one additional room for the auto-assigner, and means less manual assignment work later (and likely another roommate request that can be honored).
+* It's likely that the auto-assigner will run out of space before it assigns all students.
 
 ### Rooms That Won't Be Used
 * Offline
