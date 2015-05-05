@@ -249,7 +249,7 @@ Each report can implement one or more of the available views. To implement a vie
 The report object, after having its ```execute()``` method called, is passed to each view. The generated data should be stored inside the report object. Each implemented view is then responsible for pulling the data out of the report as desired (using accessor methods) and formatting that view's output. Once the report is run and the views are rendered, the generated data is lost. Only the output of each view is saved.
 
 ## HTML Views
-An HTML view lets the user see the output of the report directly in the browser. To create an HTML view for a report, simply extend the ```ReportHtmlView``` class, override the ```render()``` method (being sure to call ```parent::render()```), and return a string of HTML. The returned string of HTML should '''not''' be a fully-formed HTML document, just a snippet. The report's controller class must implement the ```iHtmlReportView``` interface.
+An HTML view lets the user see the output of the report directly in the browser. To create an HTML view for a report, simply extend the ```ReportHtmlView``` class, override the ```render()``` method (being sure to call ```parent::render()```), and return a string of HTML. The returned string of HTML should **not** be a fully-formed HTML document, just a snippet. The report's controller class must implement the ```iHtmlReportView``` interface.
 
 Your ```render()``` method should use the accessor methods of the report object (available in ```$this->report```) to populate the ```$this->tpl``` array of template variables, render those variables using a template, and then return the rendered HTML.
 
@@ -277,7 +277,7 @@ A CSV view lets the user generate a CSV (comma separated values) file for downlo
 The ```ReportCsvView``` class requires the report class (not the controller) to implement the ```iCSVReport``` interface. This interface requires that your report implement two methods named ```getCsvColumnsArray()``` and ```getCsvRowsArray()```. The first method returns an Array of column names which becomes the header row of the CSV file. The latter method must return a two-dimensional array containing the rows and columns of data.
 
 # Showing the Output
-Once the report is run, the views are executed, and the output stored... we then need to be able to actually '''look''' at that output. There are several commands available for this:
+Once the report is run, the views are executed, and the output stored... we then need to be able to actually _look_ at that output. There are several commands available for this:
  * ```ShowReportHtmlCommand``` - (Default) Renders a report's HTML to the page.
  * ```ShowReportPdfCommand``` - Attempts to open a PDF embedded in the browser.
  * ```ShowReportCsvCommand``` - Attempts to download the .csv file to the browser.
